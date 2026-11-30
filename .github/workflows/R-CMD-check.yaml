@@ -19,7 +19,7 @@ jobs:
       matrix:
         config:
           - {os: macOS-latest,   r: 'release'}
-          - {os: macOS-latest,   r: '3.5'}
+          - {os: macOS-latest,   r: '4.1.0'} # no R version available for arm64 before 4.1.0
           - {os: windows-latest, r: 'release'}
           - {os: ubuntu-latest,   r: 'release'}
 
